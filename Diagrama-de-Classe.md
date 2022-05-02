@@ -1,1 +1,1 @@
-![use_case_diagram](https://user-images.githubusercontent.com/64491246/166316578-7b6d641e-bb7a-45d4-bc0b-b257c277de8a.png))
+![Diagrama de Classe](https://user-images.githubusercontent.com/64491246/166316565-beab2c90-f42f-45b6-946b-b4448ffb97a3.png)
