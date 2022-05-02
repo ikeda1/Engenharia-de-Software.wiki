@@ -1,0 +1,1 @@
+![Caso de Uso](https://user-images.githubusercontent.com/64491246/166316578-7b6d641e-bb7a-45d4-bc0b-b257c277de8a.png)
